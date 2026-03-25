@@ -1,0 +1,14 @@
+<h3>event works!(click)</h3>
+<button (click)="contar($event)">contar</button>
+<label>{{contador}}</label><br />
+<h3>event inputs</h3>
+<input type="text" (input)="setCadena($event)"><label>{{cadena}}</label><br />
+<input type="text" (change)="changeCadena($event)"><label>{{cadenachange}}</label>
+<h3>event(keyup)</h3>
+<input type="text" (keyup)="setKey($event)">{{key}}{{x}}<br />
+<h3>invente una funcion</h3>
+<p>caroeventofuncion</p>
+<input type="text" (keyup)="setCarolinacoordenadas($event)">{{k}}<br />
+<p>estas yendo {{a}} pasos a la derecha</p>  <p>estas yendo {{b}} pasos a la izquierda</p> 
+ <p>estas yendo {{c}} pasos arriba</p>  <p> estas yendo {{d}} pasos abajo</p> 
+ <p>estas retrocediendo {{e}} pasos por no presionar la tecla correcta </p><br />

@@ -1,0 +1,30 @@
+/* You can add global styles to this file, and also import other style files */
+.h3,h3{
+    color:magenta;
+}
+.h2,h2{
+    background-color: rgb(250, 119, 180);
+    color:rgb(138, 43, 226)
+}
+.p,p{background-color:  rgb(248, 231, 236);
+    color:rgb(255, 0, 128);
+    font-size: 18px;
+}
+.h1,h1{
+    color:rgb(76, 2, 107);
+background-color: pink
+}
+.footer,footer{
+color: rgb(255, 70, 3);
+font-size: 8px;
+}
+
+body {
+    background-image: url("/yo.jpg");
+}
+input{
+    background-color: pink;
+    border-color: blueviolet;
+    color:aquamarine;
+    border-radius: 5px;
+}

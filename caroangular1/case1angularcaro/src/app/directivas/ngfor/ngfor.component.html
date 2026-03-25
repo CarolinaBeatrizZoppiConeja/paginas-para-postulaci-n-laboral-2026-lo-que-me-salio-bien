@@ -1,0 +1,27 @@
+<p>ngfor works!</p>
+<h2>lista</h2>
+<ul><li *ngFor="let item of estudiantes">{{item.id}}    {{item.nombre}}</li></ul>
+<ol>
+@for (e of estudiantes; track $index) {
+<li>{{e.nombre}}</li>
+}</ol>
+
+@for (e of estudiantes; track $index) {
+@if (e.id>4) {
+    <li>{{e.nombre}}</li>
+}}
+@switch (color) {
+    @case('red'){
+       <p> este es el color rojo</p>
+    }
+    @case('green'){
+       <p> este es el color verde</p>
+    }
+    @case('blue'){
+        <p>este es el color azul</p>
+    }
+    @default{
+        <p>color por defecto</p>
+    }
+}
+
